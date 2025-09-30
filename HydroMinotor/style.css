@@ -1,0 +1,251 @@
+/* navbar #076689i
+//body #2D3056
+//bbutton #0C5072
+*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #2D3056;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
+
+/* Remover largura máxima do 'main' para permitir que o carrossel se estenda */
+main {
+    margin: 2rem auto;
+    flex: 1;
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0F6E7A;
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: relative;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(to bottom, #0B6A75, #2c3e50);
+    border-width: 0 0 4px 0;
+    border-style: solid;
+}
+
+.nav-links-group {
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+.left-links {
+    justify-content: flex-start;
+}
+
+.right-links {
+    justify-content: flex-end;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 0 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+.navbar .logo img {
+    height: 40px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.navbar .logo img:hover {
+    transform: scale(1.05);
+}
+
+.navbar .nav-links-group img {
+    height: 25px;
+    width: auto;
+    vertical-align: middle;
+    transition: filter 0.3s ease;
+}
+
+.navbar .nav-links-group a:hover img {
+    filter: brightness(0.8);
+}
+
+/*parte do button*/
+h1{
+    color: #fff;
+}
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 5rem;
+    position: relative;
+}
+
+.button-container {
+    position: relative; /* Para posicionar o círculo menor */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px; /* Para dar espaço para os círculos */
+}
+
+.start-button {
+    background-color: #0C5072;
+    color: white;
+    border: 2px solid #0F6E7A; /* Borda da cor da navbar */
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(12, 80, 114, 0.8); /* Sombra para o efeito de destaque */
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.start-button:hover {
+    background-color: #0B6A75;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(11, 106, 117, 1);
+}
+
+.small-circle {
+    /* O círculo menor azul, como na imagem */
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #39A7F0; /* Um azul mais claro para destaque */
+    bottom: 30px;
+    right: 5px;
+    z-index: -1; /* Coloca ele atrás do botão principal se precisar */
+    box-shadow: 0 0 10px rgba(57, 167, 240, 0.8);
+    /* Posicionamento mais exato, você pode ajustar */
+    transform: translate(50%, 50%); 
+}
+
+/* --- Estilos para a página Impacto Ambiental --- */
+
+.page-title {
+    /* Estilo do título H1 Impacto ambiental */
+    color: white;
+    font-size: 2rem;
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+    font-weight: 500;
+}
+
+/* --- Estilos do Carrossel --- */
+.carousel-section {
+    width: 90%;
+    max-width: 650px; /* Limita a largura da imagem */
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    border-radius: 10px; /* Bordas arredondadas como na imagem */
+    overflow: hidden; /* Garante que a imagem dentro do slide respeite o border-radius */
+}
+
+/* Garante que o container interno do carrossel use a imagem inteira */
+.custom-carousel-inner img {
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+/* Ajuste do Texto Descritivo Inferior (Novo Layout) */
+.descriptive-text-new {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 3rem auto 2rem auto; /* Espaço do topo, centralizado e espaço embaixo */
+}
+
+/* --- Estilos do Rodapé (Footer) --- */
+footer {
+    background-color: #0F6E7A; /* Cor de fundo escura como na parte inferior da imagem */
+    color: white;
+    padding: 2rem 2rem 1rem 2rem;
+    width: 100%;
+    margin-top: auto; /* Garante que o footer fique no final da página */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap; /* Permite que o conteúdo quebre em telas menores */
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem; /* Espaçamento entre os links */
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffd700;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+}
+
+.social-links span {
+    margin-bottom: 0.3rem;
+    font-size: 0.85rem;
+}
+
+.social-links .icons {
+    display: flex;
+    gap: 0.4rem;
+}
+
+/* 🔑 CHAVE: Novo estilo para os ícones baseados em fonte (<i>) */
+.social-links .icons i {
+    font-size: 20px; /* Define o tamanho do ícone */
+    color: white; /* Define a cor do ícone */
+    transition: transform 0.3s ease;
+}
+
+.social-links .icons a:hover i {
+    transform: scale(1.2); /* Aumenta o tamanho no hover */
+    color: #ffd700; /* Pode mudar a cor no hover se quiser */
+}
+
+/* REMOVA AS REGRAS ANTIGAS DE IMG, como estas (se ainda existirem):
+.social-links .icons img {
+    height: 20px; 
+    width: auto;
+    filter: brightness(0) invert(1);
+}
+*/
